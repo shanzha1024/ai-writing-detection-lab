@@ -1,9 +1,26 @@
 {
-  "remote_published": false,
+  "remote_published": true,
   "remote_url": "https://github.com/shanzha1024/ai-writing-detection-lab",
-  "reason": "已指定目标仓库，等待首次推送及远程核验。",
-  "measured_detectors": ["char_tfidf_lr", "style_lr", "length_only_diagnostic"],
-  "literature_only": ["HC3_pretrained_RoBERTa", "DetectGPT", "Fast-DetectGPT", "Binoculars", "RAID"],
-  "not_executed": ["watermark_effect_experiments", "human_semantic_review", "live_multimodal_user_study"],
-  "ai_assistance_disclosure_required": true
+  "reason": "源码、报告、图表与实验数值已推送至 main，已通过无凭据 Git 读取核对远程提交。",
+  "measured_detectors": [
+    "char_tfidf_lr",
+    "style_lr",
+    "length_only_diagnostic"
+  ],
+  "literature_only": [
+    "HC3_pretrained_RoBERTa",
+    "DetectGPT",
+    "Fast-DetectGPT",
+    "Binoculars",
+    "RAID"
+  ],
+  "not_executed": [
+    "watermark_effect_experiments",
+    "human_semantic_review",
+    "live_multimodal_user_study"
+  ],
+  "ai_assistance_disclosure_required": true,
+  "published_at_utc": "2026-12-30T10:30:03.1977005Z",
+  "verified_initial_commit": "05b66726ff51c019b3b584fc68757cf57ebe305e",
+  "public_read_access_verified": true
 }
