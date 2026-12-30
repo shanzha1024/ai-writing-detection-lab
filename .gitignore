@@ -1,0 +1,12 @@
+.cache/
+.vendor/
+.venv/
+__pycache__/
+*.py[cod]
+data/samples.jsonl
+data/variants.jsonl
+models/
+private_inputs/
+.env
+*.pfx
+*.key

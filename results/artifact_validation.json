@@ -1,0 +1,10 @@
+{
+  "group_overlap": 0,
+  "verified_prediction_rows": 7182,
+  "verified_metric_rows": 27,
+  "unique_prediction_keys": true,
+  "confusion_counts_recomputed": true,
+  "asr_denominators_recomputed": true,
+  "config_digest_matches": true,
+  "watermark_status": "not_executed"
+}

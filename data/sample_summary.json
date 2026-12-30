@@ -1,0 +1,22 @@
+{
+  "domains": {
+    "finance": {
+      "eligible_pairs": 249,
+      "selected_pairs": 249
+    },
+    "open_qa": {
+      "eligible_pairs": 2391,
+      "selected_pairs": 600
+    }
+  },
+  "samples": 1698,
+  "groups": 849,
+  "split_counts": {
+    "train": 1018,
+    "validation": 338,
+    "test": 342
+  },
+  "inherited_labels": "HC3 human_answers=0; chatgpt_answers=1. Not independently forensic-verified.",
+  "grouping": "normalized question SHA-256; exact normalized answer duplicates removed globally",
+  "selection": "first eligible human and AI answer in each retained question; no truncation"
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写作清晰度辅助 · 受控实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#172b42;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1160px;margin:48px auto;padding:0 24px}h1{font-size:30px;margin:0}p{color:#51627a}.pill{color:#23615c;background:#def1ec;padding:4px 10px;border-radius:6px;font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:22px 0}.card{background:white;border:1px solid #dfe5ec;border-radius:12px;padding:22px}h2{font-size:19px;margin-top:0}textarea{width:100%;height:310px;border:1px solid #bbc9d7;border-radius:8px;padding:14px;font:15px/1.8 inherit;resize:vertical}label{display:block;margin:12px 0}select{padding:8px;max-width:100%;border:1px solid #bbc9d7;border-radius:5px}button{border:0;border-radius:7px;padding:10px 18px;background:#176b68;color:white;font-size:15px;cursor:pointer}button.secondary{background:#e7edf3;color:#243b52}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:14px;font-size:13px;max-height:280px;overflow:auto}#status{color:#9a392c}li{margin-bottom:7px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{margin:24px auto}}
+</style>
+<main><span class="pill">离线规则 · 保留改动记录</span><h1>写作清晰度辅助</h1>
+<p>在自有或获许可文本上比较固定编辑规则。工具不判断作者身份，不承诺通过检测，不处理水印。</p>
+<div class="grid"><section class="card"><h2>原文与来源声明</h2><textarea id="input" aria-label="原文" placeholder="粘贴研究样本或你有权处理的草稿"></textarea>
+<label>来源 <select id="source"><option value="self_written">我自行撰写的草稿</option><option value="licensed_human">获许可的人类研究样本</option><option value="licensed_ai">获许可的AI研究样本</option><option value="unspecified">来源尚不确定</option></select></label>
+<label>编辑规则 <select id="variant"><option value="combined">组合固定规则</option><option value="punctuation">标点与空格规范</option><option value="stock_prefaces">删减句首套语</option><option value="paragraphs">按句分段</option></select></label>
+<label><input type="checkbox" id="authorized"> 我确认有权处理此文本，且不会伪造来源或用于作弊。</label><button id="edit">生成编辑对照</button><p id="status" role="status"></p></section>
+<section class="card"><h2>编辑结果</h2><textarea id="output" readonly aria-label="编辑结果"></textarea><p>逐项检查事实、数字、引用与论证关系；自动检查通过不等于语义已审核。</p><button class="secondary" id="download" disabled>导出来源与编辑记录</button></section></div>
+<section class="card"><h2>作者核验建议</h2><ul id="suggestions"><li>先生成编辑对照，再由作者核验。</li></ul><details><summary>查看透明改动记录</summary><pre id="log">尚无记录</pre></details></section>
+</main><script>
+let lastResult=null;const el=id=>document.getElementById(id);
+el('edit').onclick=async()=>{el('status').textContent='处理中…';try{const response=await fetch('/api/edit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:el('input').value,variant:el('variant').value,source:el('source').value,authorized:el('authorized').checked})});const result=await response.json();if(!response.ok)throw new Error(result.error);lastResult=result;el('output').value=result.text;el('log').textContent=JSON.stringify({edit_log:result.edit_log,provenance:result.provenance},null,2);el('suggestions').replaceChildren(...result.suggestions.map(text=>{const node=document.createElement('li');node.textContent=text;return node}));el('download').disabled=false;el('status').textContent=result.edit_log.blocked_and_reverted?'保护字段检查未通过，已保留原文。':'已生成对照，请人工审核。'}catch(error){el('status').textContent=error.message}};
+el('download').onclick=()=>{if(!lastResult)return;const blob=new Blob([JSON.stringify(lastResult,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='writing-edit-record.json';a.click();URL.revokeObjectURL(url)};
+</script></html>

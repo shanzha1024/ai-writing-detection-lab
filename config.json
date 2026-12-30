@@ -1,0 +1,14 @@
+{
+  "seed": 20261230,
+  "pairs_per_domain": 600,
+  "domains": ["finance", "open_qa"],
+  "min_chars": 80,
+  "max_chars": 6000,
+  "train_fraction": 0.6,
+  "validation_fraction": 0.2,
+  "validation_fpr_cap": 0.05,
+  "bootstrap_replicates": 400,
+  "variants": ["original", "punctuation", "stock_prefaces", "paragraphs", "combined"],
+  "detectors": ["char_tfidf_lr", "style_lr", "length_only"],
+  "registration_note": "Fixed rules and hyperparameters before observing test scores. No detector-guided rewriting or threshold retuning on edited/test samples."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hc3",
+    "url": "https://raw.githubusercontent.com/Hello-SimpleAI/chatgpt-comparison-detection/main/README.md",
+    "sha256": "e1bc3324609bac1492810bfd370185a133b688f49800c06a4b06271e4c4c3dd8",
+    "retrieved": "2026-12-30T09:26:07.790501+00:00"
+  },
+  {
+    "id": "detectgpt",
+    "url": "https://raw.githubusercontent.com/eric-mitchell/detect-gpt/main/README.md",
+    "sha256": "7d3cae4d816fda00d8b9652a89a9d2b3111684438a88c04896fc118e6209a0b8",
+    "retrieved": "2026-12-30T09:26:11.493736+00:00"
+  },
+  {
+    "id": "fast_detectgpt",
+    "url": "https://raw.githubusercontent.com/baoguangsheng/fast-detect-gpt/main/README.md",
+    "sha256": "996ba5321fdf250dca37527386d69398f188c011608e4d3ad5ae00ccadea643a",
+    "retrieved": "2026-12-30T09:26:15.446443+00:00"
+  },
+  {
+    "id": "binoculars",
+    "url": "https://raw.githubusercontent.com/ahans30/Binoculars/main/README.md",
+    "sha256": "4a76914a5eab44439fbed659f6246facde47f6436facb44f51f624a67bea0222",
+    "retrieved": "2026-12-30T09:26:19.944563+00:00"
+  },
+  {
+    "id": "raid",
+    "url": "https://raw.githubusercontent.com/liamdugan/raid/main/README.md",
+    "sha256": "7ff574d32c60947f292cc6838fe7ae9b6e11288041e44743684f691768a158be",
+    "retrieved": "2026-12-30T09:26:26.557674+00:00"
+  }
+]

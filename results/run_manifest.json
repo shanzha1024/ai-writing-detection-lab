@@ -1,0 +1,22 @@
+{
+  "run_at": "2026-12-30T09:27:08.286753+00:00",
+  "config_sha256": "e39a9926888a54392d5b13b8c51af01f2b22704c8596a6b32c737fbf36e5d73c",
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "package_versions": {
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "markdown": "3.11.5"
+  },
+  "total_seconds": 14.234709699998348,
+  "prediction_rows": 7182,
+  "metric_rows": 27,
+  "group_overlap": 0,
+  "real_corpus": true,
+  "pretrained_detectors_executed": false,
+  "watermark_evasion_experiments_executed": false,
+  "human_semantic_review_completed": false,
+  "publication_status": "local_repository_prepared_not_published"
+}

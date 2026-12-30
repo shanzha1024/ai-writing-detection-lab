@@ -1,0 +1,65 @@
+{"domains": {"finance": {"eligible_pairs": 249, "selected_pairs": 249}, "open_qa": {"eligible_pairs": 2391, "selected_pairs": 600}}, "samples": 1698, "groups": 849, "split_counts": {"train": 1018, "validation": 338, "test": 342}, "inherited_labels": "HC3 human_answers=0; chatgpt_answers=1. Not independently forensic-verified.", "grouping": "normalized question SHA-256; exact normalized answer duplicates removed globally", "selection": "first eligible human and AI answer in each retained question; no truncation"}
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+in_domain char_tfidf_lr original: AUROC=0.9982 TPR=0.988 FPR=0.029
+in_domain char_tfidf_lr punctuation: AUROC=0.9982 TPR=0.988 FPR=0.035
+in_domain char_tfidf_lr stock_prefaces: AUROC=0.9981 TPR=0.988 FPR=0.029
+in_domain char_tfidf_lr paragraphs: AUROC=0.9980 TPR=0.994 FPR=0.088
+in_domain char_tfidf_lr combined: AUROC=0.9979 TPR=0.994 FPR=0.094
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+in_domain style_lr original: AUROC=0.9213 TPR=0.637 FPR=0.023
+in_domain style_lr punctuation: AUROC=0.9212 TPR=0.637 FPR=0.023
+in_domain style_lr stock_prefaces: AUROC=0.9214 TPR=0.626 FPR=0.018
+in_domain style_lr paragraphs: AUROC=0.9159 TPR=0.731 FPR=0.053
+in_domain style_lr combined: AUROC=0.9156 TPR=0.719 FPR=0.047
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+in_domain length_only original: AUROC=0.7329 TPR=0.392 FPR=0.029
+in_domain length_only punctuation: AUROC=0.7331 TPR=0.392 FPR=0.029
+in_domain length_only stock_prefaces: AUROC=0.7308 TPR=0.392 FPR=0.029
+in_domain length_only paragraphs: AUROC=0.7306 TPR=0.392 FPR=0.029
+in_domain length_only combined: AUROC=0.7282 TPR=0.392 FPR=0.029
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+open_qa_to_finance char_tfidf_lr original: AUROC=0.9808 TPR=1.000 FPR=0.608
+open_qa_to_finance char_tfidf_lr combined: AUROC=0.9804 TPR=1.000 FPR=0.608
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+open_qa_to_finance style_lr original: AUROC=0.8797 TPR=0.510 FPR=0.000
+open_qa_to_finance style_lr combined: AUROC=0.9108 TPR=0.725 FPR=0.098
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+open_qa_to_finance length_only original: AUROC=0.6978 TPR=0.412 FPR=0.118
+open_qa_to_finance length_only combined: AUROC=0.7042 TPR=0.412 FPR=0.137
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+finance_to_open_qa char_tfidf_lr original: AUROC=0.9694 TPR=1.000 FPR=0.942
+finance_to_open_qa char_tfidf_lr combined: AUROC=0.9660 TPR=1.000 FPR=0.942
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+finance_to_open_qa style_lr original: AUROC=0.7938 TPR=0.617 FPR=0.175
+finance_to_open_qa style_lr combined: AUROC=0.7805 TPR=0.567 FPR=0.175
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<PROJECT>\.vendor\sklearn\linear_model\_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+finance_to_open_qa length_only original: AUROC=0.7770 TPR=0.350 FPR=0.000
+finance_to_open_qa length_only combined: AUROC=0.7681 TPR=0.350 FPR=0.000
+{"run_at": "2026-12-30T09:27:08.286753+00:00", "config_sha256": "e39a9926888a54392d5b13b8c51af01f2b22704c8596a6b32c737fbf36e5d73c", "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]", "platform": "Windows-11-10.0.26300-SP0", "package_versions": {"numpy": "2.6.0", "scipy": "1.18.1", "scikit-learn": "1.10.0", "matplotlib": "3.11.2", "markdown": "3.11.5"}, "total_seconds": 14.234709699998348, "prediction_rows": 7182, "metric_rows": 27, "group_overlap": 0, "real_corpus": true, "pretrained_detectors_executed": false, "watermark_evasion_experiments_executed": false, "human_semantic_review_completed": false, "publication_status": "local_repository_prepared_not_published"}

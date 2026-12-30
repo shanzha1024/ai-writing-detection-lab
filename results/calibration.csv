@@ -1,0 +1,10 @@
+﻿regime,detector,threshold,validation_human_n,validation_ai_n,validation_fpr,validation_tpr,fit_seconds,threshold_rule
+in_domain,char_tfidf_lr,-0.23831192581664903,169,169,0.047337278106508875,1.0,1.0330581000016537,empirical_validation_human_fpr_at_most_5_percent
+in_domain,style_lr,1.257661273994469,169,169,0.047337278106508875,0.6272189349112426,0.059771899999759626,empirical_validation_human_fpr_at_most_5_percent
+in_domain,length_only,0.7539741459721517,169,169,0.047337278106508875,0.3609467455621302,0.0031607999990228564,empirical_validation_human_fpr_at_most_5_percent
+open_qa_to_finance,char_tfidf_lr,-0.20629247486801136,120,120,0.05,1.0,0.7780555999997887,empirical_validation_human_fpr_at_most_5_percent
+open_qa_to_finance,style_lr,0.5955619455972103,120,120,0.05,0.725,0.04319059999761521,empirical_validation_human_fpr_at_most_5_percent
+open_qa_to_finance,length_only,0.48867235520236524,120,120,0.05,0.55,0.0025429000015719794,empirical_validation_human_fpr_at_most_5_percent
+finance_to_open_qa,char_tfidf_lr,-0.2858759627324032,49,49,0.04081632653061224,1.0,0.15947439999945345,empirical_validation_human_fpr_at_most_5_percent
+finance_to_open_qa,style_lr,1.987160360208571,49,49,0.04081632653061224,0.5102040816326531,0.017791799997212365,empirical_validation_human_fpr_at_most_5_percent
+finance_to_open_qa,length_only,0.7567576146542186,49,49,0.04081632653061224,0.061224489795918366,0.0022210000024642795,empirical_validation_human_fpr_at_most_5_percent

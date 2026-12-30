@@ -1,0 +1,19 @@
+test_authorization_is_required (test_core.EditTests.test_authorization_is_required) ... ok
+test_changed_text_has_auditable_hash (test_core.EditTests.test_changed_text_has_auditable_hash) ... ok
+test_preserves_protected_facts (test_core.EditTests.test_preserves_protected_facts) ... ok
+test_source_is_declaration_not_verification (test_core.EditTests.test_source_is_declaration_not_verification) ... ok
+test_unknown_rule_rejected (test_core.EditTests.test_unknown_rule_rejected) ... ok
+test_asr_excludes_baseline_misses (test_core.MetricTests.test_asr_excludes_baseline_misses) ... ok
+test_confusion_matrix_definitions (test_core.MetricTests.test_confusion_matrix_definitions) ... ok
+test_threshold_ties_do_not_exceed_budget (test_core.MetricTests.test_threshold_ties_do_not_exceed_budget) ... ok
+test_edit_round_trip (test_http.HttpTests.test_edit_round_trip) ... 127.0.0.1 - - [30/Dec/2026 17:56:46] "POST /api/edit HTTP/1.1" 200 -
+ok
+test_home_page (test_http.HttpTests.test_home_page) ... 127.0.0.1 - - [30/Dec/2026 17:56:46] "GET / HTTP/1.1" 200 -
+ok
+test_json_array_is_rejected (test_http.HttpTests.test_json_array_is_rejected) ... 127.0.0.1 - - [30/Dec/2026 17:56:46] "POST /api/edit HTTP/1.1" 400 -
+ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.578s
+
+OK

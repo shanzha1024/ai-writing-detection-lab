@@ -1,0 +1,9 @@
+{
+  "status": "not_executed",
+  "authorized_watermarked_samples_provided": false,
+  "authorized_detector_provided": false,
+  "watermark_identification_results": null,
+  "post_edit_watermark_results": null,
+  "cryptographic_watermark_circumvention_implemented": false,
+  "note": "普通文本检测结果不能替代水印识别结果；不实施带密钥水印规避、移除、密钥推断、伪造或其可规避性实验。"
+}
